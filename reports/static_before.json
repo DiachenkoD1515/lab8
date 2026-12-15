@@ -1,0 +1,47 @@
+{
+  "total_warnings": 6,
+  "findings": [
+    {
+      "file": "src/auth_service.py",
+      "line": 4,
+      "rule": "HARDCODED_SECRET",
+      "severity": "MEDIUM",
+      "detail": "Hardcoded secret literal assigned to SECRET_KEY"
+    },
+    {
+      "file": "src/auth_service.py",
+      "line": 16,
+      "rule": "POTENTIAL_PATH_JOIN",
+      "severity": "LOW",
+      "detail": "os.path.join call; verify input is normalized and confined to base directory"
+    },
+    {
+      "file": "src/auth_service.py",
+      "line": 17,
+      "rule": "FILE_OPEN_CHECK",
+      "severity": "HIGH",
+      "detail": "File opened; ensure path traversal containment (os.path.realpath) is enforced"
+    },
+    {
+      "file": "src/auth_service.py",
+      "line": 9,
+      "rule": "WEAK_HASH_MD5",
+      "severity": "MEDIUM",
+      "detail": "Use of cryptographically weak hash function MD5"
+    },
+    {
+      "file": "src/auth_service.py",
+      "line": 10,
+      "rule": "WEAK_HASH_MD5",
+      "severity": "MEDIUM",
+      "detail": "Use of cryptographically weak hash function MD5"
+    },
+    {
+      "file": "src/auth_service.py",
+      "line": 24,
+      "rule": "WEAK_HASH_MD5",
+      "severity": "MEDIUM",
+      "detail": "Use of cryptographically weak hash function MD5"
+    }
+  ]
+}

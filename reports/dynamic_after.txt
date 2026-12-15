@@ -1,0 +1,18 @@
+         610 function calls (608 primitive calls) in 0.002 seconds
+
+   Ordered by: internal time
+   List reduced from 152 to 10 due to restriction <10>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+        3    0.000    0.000    0.000    0.000 {built-in method io.open}
+        3    0.000    0.000    0.000    0.000 {built-in method posix.unlink}
+        2    0.000    0.000    0.000    0.000 {built-in method posix.mkdir}
+       60    0.000    0.000    0.000    0.000 {built-in method builtins.isinstance}
+        2    0.000    0.000    0.000    0.000 /usr/local/lib/python3.10/tempfile.py:142(rng)
+        1    0.000    0.000    0.000    0.000 {built-in method _hashlib.hmac_new}
+        3    0.000    0.000    0.000    0.000 {method '__exit__' of '_io._IOBase' objects}
+      2/1    0.000    0.000    0.000    0.000 /usr/local/lib/python3.10/shutil.py:627(_rmtree_safe_fd)
+       15    0.000    0.000    0.000    0.000 {built-in method posix.lstat}
+       25    0.000    0.000    0.000    0.000 /usr/local/lib/python3.10/posixpath.py:71(join)
+
+

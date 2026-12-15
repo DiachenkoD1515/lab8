@@ -1,0 +1,19 @@
+{
+  "total_warnings": 2,
+  "findings": [
+    {
+      "file": "src/auth_service.py",
+      "line": 22,
+      "rule": "POTENTIAL_PATH_JOIN",
+      "severity": "LOW",
+      "detail": "os.path.join call; verify input is normalized and confined to base directory"
+    },
+    {
+      "file": "src/auth_service.py",
+      "line": 27,
+      "rule": "FILE_OPEN_CHECK",
+      "severity": "HIGH",
+      "detail": "File opened; ensure path traversal containment (os.path.realpath) is enforced"
+    }
+  ]
+}
